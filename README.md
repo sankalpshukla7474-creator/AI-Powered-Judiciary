@@ -297,7 +297,7 @@ This project was created for educational and demonstration purposes.
 ## 🙏 Acknowledgments
 
 - **Groq** for ultra-fast LLM inference with Llama 3.3 70B
-- **Meta AI** for the Llama 3.3 model
+
 - **React & TypeScript** communities for excellent tools
 - **Hackathon Organizers** for the opportunity
 
@@ -316,3 +316,8 @@ For demo requests or questions about the implementation, please refer to the doc
 *Making AI Trustworthy for Justice*
 
 </div>
+
+
+
+
+
