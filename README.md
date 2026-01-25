@@ -12,7 +12,7 @@ DRIVE PPT LINK OF PROJECT : https://drive.google.com/file/d/1nDhOfwaUxGHpf4Wz3r4
 
 ## 🎯 Enhanced with AI Hallucination Detection & Verification System
 
-> **Hackathon Project**: Problem Statement PS-03 - AI Hallucination Detection & Verification
+> **Hackathon Project**: Problem Statement PS-04 - AI Hallucination Detection & Verification
 
 <div align="center">
 
