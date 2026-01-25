@@ -1,7 +1,6 @@
 
-DRIVE VIDEO LINK OF PROJECT : https://drive.google.com/file/d/1ouCNW0t3gb3donCNvmYAtEjcgeVoBofe/view?usp=sharing
-
-DRIVE PPT LINK OF PROJECT : https://drive.google.com/file/d/1nDhOfwaUxGHpf4Wz3r4PfbaCwM2YMfBR/view?usp=sharing
+DRIVE VIDEO LINK OF PROJECT :https://drive.google.com/file/d/1E3Z9vB-r-5yVNrzWOQoiK_iHuuj54BIK/view?usp=drivesdk
+DRIVE PPT LINK OF PROJECT :https://drive.google.com/file/d/1FB6Njhh5waqMt5GDaYkaMq9q43Vw3fmy/view?usp=drivesdk
 
 
 
@@ -317,7 +316,16 @@ For demo requests or questions about the implementation, please refer to the doc
 
 </div>
 
+<img width="1104" height="794" alt="Screenshot 2026-01-25 at 11 54 51 AM" src="https://github.com/user-attachments/assets/4020bec2-1ed6-483b-af29-f7bb713dcde8" />
 
 
 
+
+<img width="1440" height="812" alt="Screenshot 2026-01-25 at 11 55 22 AM" src="https://github.com/user-attachments/assets/91a27480-0097-4f3d-9c34-93596e5abe74" />
+
+
+<img width="1436" height="804" alt="Screenshot 2026-01-25 at 11 55 35 AM" src="https://github.com/user-attachments/assets/a7b6de94-5a6f-45c2-974b-6f2d43f338e8" />
+
+
+<img width="1440" height="817" alt="Screenshot 2026-01-25 at 11 55 48 AM" src="https://github.com/user-attachments/assets/081a64a0-ed0e-41b2-bfed-30a0c107cef8" />
 
